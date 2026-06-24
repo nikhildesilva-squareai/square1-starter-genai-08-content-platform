@@ -1,0 +1,35 @@
+{
+  "brand": "Lumen Learning",
+  "voice": {
+    "tone": [
+      "encouraging",
+      "clear",
+      "practical",
+      "warm"
+    ],
+    "reading_level": "plain English, grade 8",
+    "person": "second person (you / your)"
+  },
+  "banned_words": [
+    "cheap",
+    "guru",
+    "hack",
+    "revolutionary",
+    "synergy",
+    "guaranteed",
+    "unlimited"
+  ],
+  "max_length": {
+    "twitter": 280,
+    "instagram": 400,
+    "email_subject": 90,
+    "blog_intro": 600,
+    "push_notification": 120
+  },
+  "must_include": "Lumen Learning",
+  "style_notes": [
+    "Lead with the learner's benefit, not the feature.",
+    "One idea per sentence; avoid jargon.",
+    "End with a gentle, specific call to action."
+  ]
+}
